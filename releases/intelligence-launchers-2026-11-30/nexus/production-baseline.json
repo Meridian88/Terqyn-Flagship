@@ -1,0 +1,162 @@
+{
+  "release": "2026-11-30",
+  "project": "prj_x9fsqkKtuEY35sm0aqlv2OAJRyzs",
+  "deployment": "dpl_3hReP5tSG1oq6PEDgM9q6eihn2MF",
+  "productionUrls": [
+    "https://terqyn.nexus",
+    "https://terqyn.tech"
+  ],
+  "sourceBaseline": "dpl_CZsj9pGtmmfheKNK94SwsXKoTSe9",
+  "files": [
+    {
+      "path": "src/404.html",
+      "uid": "b06ea8c327d1303473d5c9456225c7860511ffc0",
+      "type": "file"
+    },
+    {
+      "path": "src/about/index.html",
+      "uid": "4c2c47303ad40e9215e20c384cf87f437ed30d47",
+      "type": "file"
+    },
+    {
+      "path": "src/api/nexus-forge.mjs",
+      "uid": "81ee3f01030e83305dbef39fe32831f34e025586",
+      "type": "file"
+    },
+    {
+      "path": "src/api/vyra-media.mjs",
+      "uid": "30e29f74da9a30943c739bd34fe9bdb6f45b6688",
+      "type": "file"
+    },
+    {
+      "path": "src/command-center.webp",
+      "uid": "a9e86a5ab2d10a6393f11bec89baf3ae8c99c844",
+      "type": "file"
+    },
+    {
+      "path": "src/deck.css",
+      "uid": "5cb30ffdf3699b25229809d8867b180d18398454",
+      "type": "file"
+    },
+    {
+      "path": "src/deck.js",
+      "uid": "34b424cd97a17be7821c6bb8d850aefaec05ebf4",
+      "type": "file"
+    },
+    {
+      "path": "src/droid-agent/agent.js",
+      "uid": "6f3126cc36e1e23a1cce1d86ad1f992318ecddae",
+      "type": "file"
+    },
+    {
+      "path": "src/droid-agent/index.html",
+      "uid": "65b101f949f8beb4cec35028d7c00b746c18291d",
+      "type": "file"
+    },
+    {
+      "path": "src/droid-workshop/index.html",
+      "uid": "a61769ca23bdab7422e747cd5ea594d2ad460844",
+      "type": "file"
+    },
+    {
+      "path": "src/droid-workshop/workshop.js",
+      "uid": "8285173dc12a7118cddb51580900f06b3420814b",
+      "type": "file"
+    },
+    {
+      "path": "src/forge-portal.webp",
+      "uid": "dab5e4bbbd5ca99ae4ed0f8945d121c4069f6c65",
+      "type": "file"
+    },
+    {
+      "path": "src/index.html",
+      "uid": "1047cdab3b92d2948fa9c58c90fad069e0366678",
+      "type": "file"
+    },
+    {
+      "path": "src/lib/agent-slots.mjs",
+      "uid": "ceb00e1f4fdb1a808c049f480b8aba0acaf734f3",
+      "type": "file"
+    },
+    {
+      "path": "src/lib/droid-studio-bridge.mjs",
+      "uid": "a00ccab24a6f6b34f746f37fb4dc89f388d1476c",
+      "type": "file"
+    },
+    {
+      "path": "src/lib/forge-prefix.mjs",
+      "uid": "83933e76fc657748ad14f2a477adf0bb8e07be1d",
+      "type": "file"
+    },
+    {
+      "path": "src/lib/forge-worker.mjs",
+      "uid": "d54e81ba73f1368822f62c3c02b0c9bd2c9c8ded",
+      "type": "file"
+    },
+    {
+      "path": "src/nexus-acceptance.js",
+      "uid": "1e5fc0c2c91232526c56ad1e9c9ab9ad1b45661e",
+      "type": "file"
+    },
+    {
+      "path": "src/nexus-center.webp",
+      "uid": "0666609e161b7c2fdf19e1849463bedbef782e68",
+      "type": "file"
+    },
+    {
+      "path": "src/nexus-chat.js",
+      "uid": "5ab2f75af6b2b1eb500eaec61ec3d0fe60f5840a",
+      "type": "file"
+    },
+    {
+      "path": "src/nexus-labs.jpeg",
+      "uid": "f9ad2685072b2d32b7ccf57a037ba58647ca5dca",
+      "type": "file"
+    },
+    {
+      "path": "src/nexus-tutorial.mp4",
+      "uid": "bc8acc93801e744109b81d49120da320a9287fb5",
+      "type": "file"
+    },
+    {
+      "path": "src/nexus-tutorial.vtt",
+      "uid": "c67fea8372dd523a876fce91c31646763c5877a2",
+      "type": "file"
+    },
+    {
+      "path": "src/nexus-workspace.html",
+      "uid": "8402da78a28dc3c9789f44255a54b94685be0804",
+      "type": "file"
+    },
+    {
+      "path": "src/tutorial-player.js",
+      "uid": "82d5ede59de3153fc1938e950d00960f828f51c4",
+      "type": "file"
+    },
+    {
+      "path": "src/tutorial-poster.jpg",
+      "uid": "9206453d54a9f41f4eb7585bb4850ac08304ce10",
+      "type": "file"
+    },
+    {
+      "path": "src/vercel.json",
+      "uid": "dc7de5f1971cd77451d112ee1deaa42760803fdc",
+      "type": "file"
+    },
+    {
+      "path": "src/vyra.html",
+      "uid": "8684aff4914e1a9cbd585c9f52c878ba8971df0f",
+      "type": "file"
+    },
+    {
+      "path": "out/api/nexus-forge",
+      "uid": "team_GYyttFIMibTlzPFZ5EOimhfq-f0c82c65c6b29618c1a19247cf9978cccf",
+      "type": "lambda"
+    },
+    {
+      "path": "out/api/vyra-media",
+      "uid": "team_GYyttFIMibTlzPFZ5EOimhfq-9f1456d3fe9c271cee4e11a82a8f21f3fa",
+      "type": "lambda"
+    }
+  ]
+}
